@@ -1,5 +1,6 @@
+import { Alert } from "@/utils/alert";
 import React, { useState } from "react";
-import { View, Text, Alert, KeyboardAvoidingView, Platform } from "react-native";
+import { View, Text, KeyboardAvoidingView, Platform } from "react-native";
 import { useForm } from "react-hook-form";
 import Input from "@/components/Input";
 import Button from "@/components/Button";

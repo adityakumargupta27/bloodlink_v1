@@ -1,17 +1,17 @@
 import React from "react";
 import { Text, TextInput, TextInputProps, View } from "react-native";
-import { Controller, Control } from "react-hook-form";
+import { Controller, Control, FieldValues, Path } from "react-hook-form";
 import { useTheme } from "@/hooks/useTheme";
 
-type Props = TextInputProps & {
-  control: Control<any>;
-  name: string;
+type Props<T extends FieldValues> = TextInputProps & {
+  control: Control<T>;
+  name: Path<T>;
   label: string;
   rules?: object;
   error?: string;
 };
 
-export default function Input({ control, name, label, rules, error, ...rest }: Props) {
+export default function Input<T extends FieldValues>({ control, name, label, rules, error, ...rest }: Props<T>) {
   const { colors } = useTheme();
   return (
     <View style={{ marginBottom: 12 }}>
@@ -22,6 +22,7 @@ export default function Input({ control, name, label, rules, error, ...rest }: P
         rules={rules}
         render={({ field: { onChange, onBlur, value } }) => (
           <TextInput
+            accessibilityLabel={label}
             value={value ?? ""}
             onChangeText={onChange}
             onBlur={onBlur}

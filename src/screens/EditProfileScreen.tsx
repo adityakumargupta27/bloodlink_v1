@@ -1,5 +1,6 @@
+import { Alert } from "@/utils/alert";
 import React, { useState } from "react";
-import { ScrollView, View, Text, Alert } from "react-native";
+import { ScrollView, View, Text } from "react-native";
 import { useForm } from "react-hook-form";
 import Input from "@/components/Input";
 import Button from "@/components/Button";

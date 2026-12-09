@@ -1,6 +1,6 @@
 export default {
   expo: {
-    name: "Blood Donation",
+    name: "BloodLink",
     slug: "blood-donation-app",
     version: "1.0.0",
     orientation: "portrait",
@@ -9,6 +9,7 @@ export default {
     assetBundlePatterns: ["**/*"],
     ios: { supportsTablet: true, bundleIdentifier: "com.college.blooddonation" },
     android: { package: "com.college.blooddonation" },
+    web: { bundler: "metro" },
     extra: {
       SUPABASE_URL: process.env.SUPABASE_URL,
       SUPABASE_ANON_KEY: process.env.SUPABASE_ANON_KEY,

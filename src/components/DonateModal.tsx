@@ -1,5 +1,6 @@
+import { Alert } from "@/utils/alert";
 import React, { useState } from "react";
-import { Modal, View, Text, Pressable, Alert, Linking, TextInput } from "react-native";
+import { Modal, View, Text, Pressable, Linking, TextInput } from "react-native";
 import Button from "@/components/Button";
 import { useAuth } from "@/hooks/useAuth";
 import { useTheme } from "@/hooks/useTheme";

@@ -1,5 +1,6 @@
+import { Alert } from "@/utils/alert";
 import React, { useState } from "react";
-import { ScrollView, View, Text, Alert, Pressable } from "react-native";
+import { ScrollView, View, Text, Pressable } from "react-native";
 import { useForm } from "react-hook-form";
 import Input from "@/components/Input";
 import Button from "@/components/Button";
@@ -17,7 +18,7 @@ type Form = {
   city: string;
 };
 
-export default function RegisterScreen() {
+export default function RegisterScreen({ navigation }: any) {
   const { colors } = useTheme();
   const { control, handleSubmit, formState: { errors } } = useForm<Form>();
   const [loading, setLoading] = useState(false);
@@ -41,6 +42,7 @@ export default function RegisterScreen() {
       });
       if (error) throw error;
       Alert.alert("Success", "Account created. Please log in.");
+      navigation.navigate("Login");
     } catch (e: any) {
       Alert.alert("Registration failed", e.message);
     } finally {

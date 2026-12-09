@@ -1,0 +1,12 @@
+export const styles = `
+.community-shell{display:flex;flex-direction:column;width:100%;max-width:1100px;margin:0 auto;height:100dvh;background:white;font:16px system-ui}.community-shell header{padding:10px 16px;background:#faf7f2}.community-shell header button{border:0;background:transparent;color:#691c30;font:600 15px system-ui;cursor:pointer;padding:7px}.community-content{display:flex;flex:1;min-height:0;flex-direction:column}.bloodlink{color:#292421;background:#faf7f2;box-sizing:border-box;min-height:100vh;padding:0 clamp(20px,6vw,100px);font:16px/1.5 system-ui,sans-serif;overflow:auto}
+.bloodlink *{box-sizing:border-box}.bloodlink header,.bloodlink footer,.cardtop{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bloodlink header{height:86px;border-bottom:1px solid #d8d0c7}.bloodlink header strong{font-size:24px;letter-spacing:-1px}.mark{display:inline-grid;place-items:center;background:#ad213c;color:white;border-radius:9px;width:35px;height:35px;line-height:1}
+.bloodlink a{color:inherit;text-underline-offset:4px}.hero{display:grid;grid-template-columns:1.45fr 1fr;gap:6vw;align-items:center;max-width:1280px;margin:auto;padding:clamp(56px,10vh,150px) 0}
+.bloodlink h1,.bloodlink h2{font-family:Georgia,serif;letter-spacing:-.055em;line-height:1.04;font-weight:500;margin:0}.bloodlink h1{font-size:clamp(52px,6.6vw,102px)}.bloodlink h1 em{color:#a52340}.intro p{font-size:20px;max-width:490px;color:#575048;margin:24px 0 30px}
+.bloodlink button,.bloodlink .action{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;border:0;background:#302824;color:white;font:600 16px system-ui;padding:15px 22px;border-radius:8px;cursor:pointer;text-decoration:none}.bloodlink button:disabled{opacity:.7}.bloodlink button:hover,.bloodlink .action:hover{filter:brightness(1.15)}
+#pledge{padding:clamp(24px,3vw,44px);border-radius:20px;background:#691c30;color:#fff5ef}.cardtop{font-size:13px;color:#f4c5c5}.drop{width:37px;height:37px;display:block;border-radius:65% 3% 65% 65%;background:#f7a6aa;transform:rotate(-45deg);margin:10px}
+.bloodlink h2{font-size:42px;margin-top:50px}#pledge p{color:#f4d9d7}#pledge button,#pledge .action{width:100%;background:#fff1e8;color:#541527;margin:10px 0}#pledge small{display:block;color:#f4d9d7}.intro .notice{font-size:14px}
+.bloodlink footer{border-top:1px solid #d8d0c7;padding:18px 0;font-size:14px;color:#62564f}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:36px}.bloodlink header{height:70px}.bloodlink h2{margin-top:30px}}
+`;

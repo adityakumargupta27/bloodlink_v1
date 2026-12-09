@@ -1,5 +1,6 @@
+import { Alert } from "@/utils/alert";
 import React, { useCallback, useState } from "react";
-import { View, Text, FlatList, ActivityIndicator, RefreshControl, Alert, Pressable, Linking } from "react-native";
+import { View, Text, FlatList, ActivityIndicator, RefreshControl, Pressable, Linking } from "react-native";
 import { useFocusEffect } from "@react-navigation/native";
 import Card from "@/components/Card";
 import { useAuth } from "@/hooks/useAuth";
